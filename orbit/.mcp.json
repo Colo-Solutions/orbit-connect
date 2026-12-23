@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "orbit": { "type": "http", "url": "https://mcp.colosolutions.com/mcp" }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "orbit-connect",
+  "description": "Connects Claude Code to Orbit",
+  "owner": { "name": "Orbit" },
+  "plugins": [
+    { "name": "orbit", "source": "./orbit", "description": "Connects Claude Code to Orbit. Each person signs in with their own account." }
+  ]
+}

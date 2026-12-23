@@ -1,0 +1,6 @@
+{
+  "name": "orbit",
+  "version": "0.1.0",
+  "description": "Connects Claude Code to Orbit. Each person signs in with their own account.",
+  "author": { "name": "Orbit" }
+}
